@@ -1,4 +1,4 @@
-# CompTIA Learning Resources
+# CompTIA Learning & Study Resources
 
 A structured learning repository for CompTIA study materials, including original study guides, educational notes, and Persian-language training resources.
 
