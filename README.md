@@ -1,49 +1,49 @@
-# مجموعهٔ دوره‌ها و کتاب‌های CompTIA
+# CompTIA Learning Resources
 
-به این مجموعهٔ آموزشی خوش آمدید. این مخزن برای انتشار و نگهداری **کتاب‌ها، جزوه‌ها و منابع آموزشی فارسی CompTIA** تهیه شده است.
+A structured learning repository for CompTIA study materials, including original study guides, educational notes, and Persian-language training resources.
 
-نویسنده و گردآورندهٔ محتوای تألیفی این مجموعه **مبین کبیر** است. هدف، ساخت یک کتابخانهٔ آموزشی منظم و قابل‌گسترش است؛ به‌طوری‌که هر دوره یا مبحث در بخش مستقل خود قرار بگیرد و کتاب‌های بعدی بدون به‌هم‌ریختن ساختار مخزن اضافه شوند.
+The original educational content in this repository is authored and curated by **Mobin Kabir**. The goal is to build an organized, expandable learning library in which each certification or subject has its own dedicated section, making it easy to add future materials without disrupting the repository structure.
 
-## اولین عنوان مجموعه
+## First Release
 
-### CompTIA A+ V15 — راهنمای جامع و کاربردی فارسی
+### CompTIA A+ V15 — Comprehensive Practical Study Guide
 
-- **نویسنده:** مبین کبیر
-- **زبان:** فارسی
-- **سری آزمون:** V15
-- **آزمون‌ها:** Core 1 (220-1201) و Core 2 (220-1202)
-- **قالب انتشار:** PDF
-- **تعداد صفحات:** ۱۷۳ صفحه
+- **Author:** Mobin Kabir
+- **Content language:** Persian
+- **Exam series:** V15
+- **Exams covered:** Core 1 (220-1201) and Core 2 (220-1202)
+- **Format:** PDF
+- **Length:** 173 pages
 
-این کتاب با رویکرد آموزشی و کاربردی، موضوعاتی از جمله مبانی پشتیبانی و عیب‌یابی، دستگاه‌های همراه، شبکه و کابل‌کشی، سخت‌افزار و ذخیره‌سازی، نمایشگرها و چاپگرها، مجازی‌سازی و رایانش ابری، سیستم‌عامل‌ها، امنیت، عیب‌یابی نرم‌افزار و رویه‌های حرفه‌ای را دنبال می‌کند.
+This guide takes a practical, learning-oriented approach to the core topics covered by CompTIA A+. It includes foundational IT support and troubleshooting, mobile devices, networking and cabling, hardware and storage, displays and printers, virtualization and cloud computing, operating systems, security, software troubleshooting, and professional procedures.
 
-**[دریافت کتاب CompTIA A+ V15 — فایل PDF](comptia%20A%2B.pdf)**
+**[Download the CompTIA A+ V15 Study Guide (PDF)](comptia%20A%2B.pdf)**
 
-فایل کتاب در ریشهٔ مخزن با نام `comptia A+.pdf` قرار دارد.
+The PDF is available in the repository root as `comptia A+.pdf`.
 
-## نقشهٔ توسعهٔ مجموعه
+## Roadmap
 
-در ادامه، کتاب‌ها و مباحث دیگر CompTIA نیز به همین مخزن اضافه می‌شوند. برای حفظ نظم، هر عنوان جدید در بخش یا پوشهٔ مستقل خودش قرار خواهد گرفت.
+Additional CompTIA books, subjects, and learning materials will be added to this repository over time. Each new title will be organized in its own dedicated section or directory to keep the collection easy to navigate.
 
-| بخش | وضعیت |
+| Section | Status |
 |---|---|
-| CompTIA A+ — V15 | **منتشرشده**؛ کتاب نخست مجموعه |
-| کتاب‌ها و مباحث بعدی CompTIA | در انتشارهای بعدی اضافه می‌شوند |
+| CompTIA A+ — V15 | **Published** — first title in the collection |
+| Future CompTIA books and topics | Planned for upcoming releases |
 
-## دربارهٔ اثر و حقوق نشر
+## About the Work and Copyright
 
-این کتاب یک منبع آموزشی مستقل و تألیفی است که با اتکا به اهداف عمومی منتشرشدهٔ آزمون تدوین شده است؛ متن آن بازنشر یا ترجمهٔ یک کتاب تجاری نیست.
+This study guide is an independent educational work developed with reference to publicly available exam objectives. Its text is original and is not a reproduction or translation of a commercially published book.
 
-**CompTIA** و نام گواهی‌نامه‌های آن علائم تجاری متعلق به صاحبان حقوق مربوط هستند. این مجموعه مستقل است و وابستگی، تأیید یا حمایت رسمی CompTIA را ادعا نمی‌کند.
+**CompTIA** and the names of its certifications are trademarks of their respective owners. This repository is an independent project and does not claim any official affiliation with, endorsement by, or sponsorship from CompTIA.
 
-حقوق محتوای تألیفی این اثر متعلق به نویسنده است. بازنشر تجاری یا انتشار نسخهٔ تغییریافته بدون اجازهٔ صاحب اثر مجاز نیست.
+Copyright in the original content of this work belongs to its author. Commercial republication or distribution of modified versions is not permitted without the copyright holder's permission.
 
-## مشارکت و بازخورد
+## Feedback and Contributions
 
-برای پیشنهاد اصلاح، گزارش خطا یا درخواست افزودن مبحث آموزشی، می‌توانید از بخش [Issues](../../issues) همین مخزن استفاده کنید.
+For corrections, error reports, or suggestions for additional learning topics, please use the repository's [Issues](../../issues) section.
 
 ---
 
-**نویسنده:** مبین کبیر  
-**وب‌سایت:** [mobinkabir.ir](https://www.mobinkabir.ir)  
-**ارتباط:** [mobinkabir@gmail.com](mailto:mobinkabir@gmail.com)
+**Author:** Mobin Kabir  
+**Website:** [mobinkabir.ir](https://www.mobinkabir.ir)  
+**Contact:** [mobinkabir@gmail.com](mailto:mobinkabir@gmail.com)
